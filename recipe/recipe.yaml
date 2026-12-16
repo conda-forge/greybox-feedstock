@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.11"
+  version: "1.0.12"
 
 package:
   name: greybox
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/greybox/greybox-${{ version }}.tar.gz
-  sha256: ebb575d527496b1fef9ced71b9eb49edbeff0b5be659459ce6e6c57cc5a20ea7
+  sha256: da5e3abb1f489818eb18c1bf5e568fa47ceb2bafdb5d3dc776e4d3a7b0e9738e
 
 build:
   number: 0
