@@ -12,7 +12,7 @@ source:
   sha256: da5e3abb1f489818eb18c1bf5e568fa47ceb2bafdb5d3dc776e4d3a7b0e9738e
 
 build:
-  number: 0
+  number: 1
   script: ${{ PYTHON }} -m pip install . -vv
 
 requirements:
